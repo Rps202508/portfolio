@@ -765,11 +765,11 @@
       <h2 class="section-title">Read the full resume</h2>
       <div class="resume-box">
         <div class="resume-frame-wrap" id="resumeFrameWrap">
-          <div class="resume-fallback">resume.pdf not found yet —<br>drop your resume file next to index.html, named <strong>resume.pdf</strong>, to enable this viewer.</div>
+          <iframe src="https://drive.google.com/file/d/18C4ugCZBmg6l_TpDr14fMRMCxSaubefD/preview" title="Resume preview" allow="autoplay"></iframe>
         </div>
         <div class="resume-actions">
-          <a href="resume.pdf" target="_blank" class="btn btn-ghost">View Resume</a>
-          <a href="resume.pdf" download class="btn btn-primary">Download Resume</a>
+          <a href="https://drive.google.com/file/d/18C4ugCZBmg6l_TpDr14fMRMCxSaubefD/view" target="_blank" rel="noopener" class="btn btn-ghost">View Resume</a>
+          <a href="https://drive.google.com/uc?export=download&id=18C4ugCZBmg6l_TpDr14fMRMCxSaubefD" class="btn btn-primary">Download Resume</a>
         </div>
       </div>
     </div>
@@ -782,7 +782,7 @@
       <h2>Let's build something amazing together</h2>
       <p>Open to Software Developer, AI Engineer, and Full Stack roles — reach out and I'll get back to you quickly.</p>
       <div class="contact-links">
-        <a href="mailto:rpsprakash2502@gmail.com" class="contact-link">Email</a>
+        <a href="mailto:your.email@example.com" class="contact-link">Email</a>
         <a href="https://linkedin.com/in/your-handle" target="_blank" class="contact-link">LinkedIn</a>
         <a href="https://github.com/your-handle" target="_blank" class="contact-link">GitHub</a>
       </div>
@@ -952,15 +952,6 @@
   }
   loadGithub();
 
-  // ---------- resume iframe (only mount if file exists) ----------
-  (function checkResume(){
-    fetch('resume.pdf', { method:'HEAD' }).then(res => {
-      if(res.ok){
-        const wrap = document.getElementById('resumeFrameWrap');
-        wrap.innerHTML = '<iframe src="resume.pdf" title="Resume preview"></iframe>';
-      }
-    }).catch(()=>{});
-  })();
 </script>
 
 </body>
